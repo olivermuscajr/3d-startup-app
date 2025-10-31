@@ -7,7 +7,7 @@ const Header = () => {
     const toggleMenuButton = () => {
         setIsMenuOpen(!isMenuOpen);
         const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenu
+        mobileMenu.classList.toggle("hidden")
     };
 
     return (
